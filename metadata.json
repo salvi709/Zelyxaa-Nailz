@@ -1,0 +1,6 @@
+{
+  "name": "ZELYXAA NAILZ",
+  "description": "Bespoke nail art studio, private appointment booking, gallery lookbook, and hand-painted custom press-on nail shop.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
